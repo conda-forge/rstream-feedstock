@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: rstream
-  version: "1.1.1"
+  version: "1.1.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/rstream-${{ version }}.tar.gz
-  sha256: d7acd26bfde3f23403f0c2b1fa1bcbd794038b398dc897b30bdc0e7a8ff645bd
+  sha256: 094ae432e2735102a7e6ab5c5f898ded4479e2eb2e6046a9d06454c2ebb431b5
 
 build:
   number: 0
